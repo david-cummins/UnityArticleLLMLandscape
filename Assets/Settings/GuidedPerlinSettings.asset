@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4dc876d5fbac040498db71e90b603978, type: 3}
+  m_Name: GuidedPerlinSettings
+  m_EditorClassIdentifier: Assembly-CSharp::ArticleLLMLandscape.TerrainTools.GuidedPerlinSettings
+  seed: 3
+  baselineHeight: 0.5
+  noiseStrength: 8
+  previewStrength: 1
+  blendMode: 0
+  octaves:
+  - enabled: 1
+    frequency: 0.75
+    amplitude: 0.08
+    softLowerCap: -0.09999999
+    softUpperCap: 0.09999999
+    capSoftness: 0.4
+    maxDamping: 1
+    dampingStart: 5
+    dampingFull: 60
+  - enabled: 1
+    frequency: 1.5
+    amplitude: 0.04
+    softLowerCap: -0.05
+    softUpperCap: 0.049999997
+    capSoftness: 0.2
+    maxDamping: 0.75
+    dampingStart: 4
+    dampingFull: 45
+  - enabled: 1
+    frequency: 3
+    amplitude: 0.02
+    softLowerCap: -0.024999999
+    softUpperCap: 0.024999999
+    capSoftness: 0.01
+    maxDamping: 0.45
+    dampingStart: 3
+    dampingFull: 30
+  - enabled: 1
+    frequency: 6
+    amplitude: 0.01
+    softLowerCap: -0.012499999
+    softUpperCap: 0.012499999
+    capSoftness: 0.005
+    maxDamping: 0.2
+    dampingStart: 2
+    dampingFull: 20
+  - enabled: 1
+    frequency: 12
+    amplitude: 0.005
+    softLowerCap: -0.0062499996
+    softUpperCap: 0.0062499996
+    capSoftness: 0.0025
+    maxDamping: 0.05
+    dampingStart: 1
+    dampingFull: 12
+  - enabled: 1
+    frequency: 24
+    amplitude: 0.0025
+    softLowerCap: -0.037499998
+    softUpperCap: 0.037499998
+    capSoftness: 0.015
+    maxDamping: 0
+    dampingStart: 3
+    dampingFull: 40
+  - enabled: 1
+    frequency: 48
+    amplitude: 0.00125
+    softLowerCap: -0.037499998
+    softUpperCap: 0.037499998
+    capSoftness: 0.015
+    maxDamping: 0
+    dampingStart: 3
+    dampingFull: 40
+  - enabled: 1
+    frequency: 96
+    amplitude: 0.000625
+    softLowerCap: -0.037499998
+    softUpperCap: 0.037499998
+    capSoftness: 0.015
+    maxDamping: 0
+    dampingStart: 3
+    dampingFull: 40
